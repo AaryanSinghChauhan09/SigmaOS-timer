@@ -3,9 +3,11 @@
 SigmaOS component: **timer**.
 
 ## Overview
-Bash component manager for `timer` following the launcher pattern.
+Timer/cron-like scheduler for SigmaOS.
 
 ## Commands
 
-`sigmaos-timer` — install/deploy/status/reset commands for the `timer` package.
+`sigmaos-timer` — Timer scheduler.
 
+- add/list/remove/run/path
+- State persists under `$XDG_STATE_HOME/sigmaos/`.
