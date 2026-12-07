@@ -1,5 +1,5 @@
 [component]
-name = "SigmaOS-timer"
+name = "SigmaOS-timer2"
 tier = 2
 stability = "beta"
 language = "shell"
