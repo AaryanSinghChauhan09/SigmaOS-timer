@@ -31,6 +31,12 @@ pub struct TimerConfig {
     pub jobs: BTreeMap<String, TimerJob>,
 }
 
+impl Default for TimerConfig {
+    fn default() -> Self {
+        Self::new()
+    }
+}
+
 impl TimerConfig {
     pub fn new() -> Self {
         Self {

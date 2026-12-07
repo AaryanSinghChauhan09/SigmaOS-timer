@@ -15,7 +15,7 @@ fn load() -> sigmaos_timer::TimerConfig {
         fs::read_to_string(&path)
             .ok()
             .and_then(|s| sigmaos_timer::TimerConfig::from_json(&s).ok())
-            .unwrap_or_else(sigmaos_timer::TimerConfig::new)
+            .unwrap_or_default()
     } else {
         sigmaos_timer::TimerConfig::default()
     }
