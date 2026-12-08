@@ -14,9 +14,3 @@ depends_on = []
 status = "Implemented"
 test_evidence = "test.sh: syntax + metadata + isolated-HOME lifecycle checks"
 next_mestone = "Per-app config polish"
-
-[consolidation]
-status = "consolidated"
-into = "SigmaOS-timer"
-date = "2026-12-07"
-note = "Byte-identical duplicate of SigmaOS-timer; consolidated and archived (reversible via unarchive)."
