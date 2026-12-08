@@ -1,13 +1,13 @@
-# SigmaOS-timer — Status, Connections & AI Agent Development Rules
+# SigmaOS-timer2 — Status, Connections & AI Agent Development Rules
 
-> **Last Inspected:** 2026-12-08 | **Component ID:** `sigmaos-timer` | **License:** `GPL-3.0-or-later`
+> **Last Inspected:** 2026-12-08 | **Component ID:** `sigmaos-timer2` | **License:** `GPL-3.0-or-later`
 
 ## 1. Current Working Status
 
 - **Description:** SigmaOS integration for GNOME Timer: package management, config deployment, and CLI helpers.
 - **Working State:** **Implemented & Tested**
-- **Component Metadata:** Name `SigmaOS-timer` · Version `0.1.0` · Kind `app_integration` · Category `Utilities`
-- **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
+- **Component Metadata:** Name `SigmaOS-timer` · Version `0.1.0` · Kind `component` · Category `unclassified`
+- **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** Yes
 - **Test Evidence:** test.sh: syntax + metadata + isolated-HOME lifecycle checks
 - **Next Milestone:** Not recorded in COMPONENT.toml
 - **Primary Language & Build:** `Rust` (`Cargo.toml`)
@@ -15,13 +15,13 @@
 - **Rust Safety Guard:** Yes (`#![forbid(unsafe_code)]` present)
 - **Cargo Crates:** `dirs`, `serde`, `serde_json`
 - **CI Workflows:** `ci.yml`
-- **Git State:** Branch `main` · Remote `https://github.com/AaryanSinghChauhan09/SigmaOS-timer.git` · Last Commit: `af92203 (2026-12-08) Revert "consolidate: identical duplicate of SigmaOS-timer"` · Dirty Paths: 2
+- **Git State:** Branch `main` · Remote `https://github.com/AaryanSinghChauhan09/SigmaOS-timer2.git` · Last Commit: `af92203 (2026-12-08) Revert "consolidate: identical duplicate of SigmaOS-timer"` · Dirty Paths: 2
 
 ## 2. Connection Status (SigmaOS Fleet Interconnectivity)
 
 - **Provides:** `app-manager:timer`
 - **Consolidation / Suite Status:** Standalone (not part of a consolidated suite in `CONSOLIDATION.toml`)
-- **Fleet Control Plane (`SigmaOS`):** `tools-sigmaos.sh` Present · `AGENTS.md` Present · `COMPONENTS.toml` Registered
+- **Fleet Control Plane (`SigmaOS`):** `tools-sigmaos.sh` Present · `AGENTS.md` Present · `COMPONENTS.toml` Not Registered
 - **GitHub Wiki Staging (`wiki/`):** Present & Clean
 - **Reverse Dependents (0):** None
 - **Declared Dependencies (0, 0 unresolved):**
