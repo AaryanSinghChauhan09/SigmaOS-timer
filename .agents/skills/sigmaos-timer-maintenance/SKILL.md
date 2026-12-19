@@ -1,6 +1,6 @@
 ---
 name: sigmaos-timer-maintenance
-description: Maintain SigmaOS-timer (system): SigmaOS integration for GNOME Timer: package management, config deployment, and CLI helpers.
+description: "Maintain SigmaOS-timer (system): SigmaOS integration for GNOME Timer: package management, config deployment, and CLI helpers."
 ---
 
 # SigmaOS-timer Maintenance & Parity Skill
