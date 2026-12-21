@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-timer
 - **Description:** SigmaOS integration for GNOME Timer: package management, config deployment, and CLI helpers.
-- **Implementation:** Rust crate — 2 source file(s), ~177 LOC
+- **Implementation:** Rust — 2 source file(s), ~177 LOC + 2 shell script(s), ~99 LOC
 - **Language:** shell · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs(wiki): remove stray .bak migration artifacts (2026-12-20)
+- **Last commit:** docs(wiki): replace boilerplate Home with honest component summary (2026-12-21)
 - **Working tree:** clean
 
 ## Connection status
