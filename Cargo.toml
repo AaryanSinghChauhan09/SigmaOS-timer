@@ -3,7 +3,7 @@ name = "sigmaos_timer"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS component: timer"
+description = "SigmaOS integration for GNOME Timer: package management, config deployment, and CLI helpers."
 
 [dependencies]
 serde = { version = "1.0", features = ["derive"] }
