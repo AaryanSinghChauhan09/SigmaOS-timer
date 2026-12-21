@@ -9,7 +9,7 @@
 - **Component Metadata:** Name `SigmaOS-timer` · Version `0.1.0` · Kind `component` · Category `unclassified`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** Yes
 - **Test Evidence:** test.sh: syntax + metadata + isolated-HOME lifecycle checks
-- **Next Milestone:** Not recorded in COMPONENT.toml
+- **Next Milestone:** Tracked under `## What's next` below
 - **Primary Language & Build:** `Rust` (`Cargo.toml`)
 - **Codebase Footprint:** 4 source file(s), 255 non-empty LOC, 0 dedicated test file(s), Unit/Inline Tests: Yes
 - **Rust Safety Guard:** Yes (`#![forbid(unsafe_code)]` present)
