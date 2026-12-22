@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-timer
 - **Description:** SigmaOS integration for GNOME Timer: package management, config deployment, and CLI helpers.
-- **Implementation:** Rust — 2 source file(s), ~177 LOC + 2 shell script(s), ~99 LOC
+- **Implementation:** Rust — 2 source file(s), ~177 LOC + 2 shell script(s), ~100 LOC
 - **Language:** shell · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: normalize provides formatting to generator convention (2026-12-22)
+- **Last commit:** fix: define root before repo_of so check resolves deps under set -u (2026-12-22)
 - **Working tree:** clean
 
 ## Connection status
