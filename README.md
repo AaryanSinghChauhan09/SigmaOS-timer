@@ -1,19 +1,41 @@
 # SigmaOS-timer
 
-SigmaOS component: **timer**.
+> Timer/cron-like scheduler for SigmaOS
 
-## Overview
-Timer/cron-like scheduler for SigmaOS.
+Schedules and runs commands at intervals or times — the SigmaOS
+equivalent of a lightweight cron/at hybrid for user-level jobs.
 
-## Commands
+## Details
 
-`sigmaos-timer` — Timer scheduler.
+- **Kind:** binary (`sigmaos-timer`)
+- **Language:** Rust
+- **Maturity:** Implemented — `cargo test`
+- **License:** GPL-3.0-or-later
 
-- add/list/remove/run/path
-- State persists under `$XDG_STATE_HOME/sigmaos/`.
+## Build & Test
+
+```sh
+cargo build --release
+cargo test
+cargo clippy -- -D warnings
+cargo fmt --check
+```
+
+## Usage
+
+```sh
+sigmaos-timer <add|list|remove|run> [name|schedule] [command]
+sigmaos-timer path     # show state directory
+```
+
+State persists under `$XDG_STATE_HOME/sigmaos/`.
+
+> Note: `SigmaOS-timer2` is the parallel v2 rewrite of this component —
+> check `COMPONENT.toml`/`STATUS.md` in both repos to see which is
+> canonical before extending either.
 
 ## See Also
 
-- [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet connector & registry
-- [SigmaOS-meta](https://github.com/AaryanSinghChauhan09/SigmaOS-meta) — fleet status & agent guide
-- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — bootable images + installers
+- [SigmaOS-cron](https://github.com/AaryanSinghChauhan09/SigmaOS-cron) —
+  system cron daemon
+- [SigmaOS-timer2](https://github.com/AaryanSinghChauhan09/SigmaOS-timer2)
