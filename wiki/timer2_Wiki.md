@@ -4,7 +4,7 @@ SigmaOS integration for GNOME Timer: package management, config deployment, and 
 
 ## Component contract
 
-- **Provides:** app-manager:timer
+- **Provides:** `app-manager:timer`
 - **Maturity:** Implemented
 - **Language:** shell
 
